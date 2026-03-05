@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BookShelf.Model/1.0.0": {
+        "runtime": {
+          "BookShelf.Model.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BookShelf.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "CreateBookAsync",
+    "RelativePath": "api/v1/books",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BookShelf.Api.Book.Contract.CreateBook",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "GetBooksAsync",
+    "RelativePath": "api/v1/books/{bookId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bookId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

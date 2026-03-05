@@ -1,0 +1,12 @@
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\bin\Debug\net8.0\BookShelf.Model.deps.json
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\bin\Debug\net8.0\BookShelf.Model.dll
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\bin\Debug\net8.0\BookShelf.Model.pdb
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.AssemblyInfoInputs.cache
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.AssemblyInfo.cs
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.csproj.CoreCompileInputs.cache
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.sourcelink.json
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.dll
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\refint\BookShelf.Model.dll
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\BookShelf.Model.pdb
+C:\mine\KPI\6sem\DataInCloud\dic-2026-samkoviy-vit\BookShelf\BookShelf.Model\obj\Debug\net8.0\ref\BookShelf.Model.dll

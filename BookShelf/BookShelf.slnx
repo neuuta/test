@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BookShelf.Api/BookShelf.Api.csproj" />
+  <Project Path="BookShelf.Dal/BookShelf.Dal.csproj" />
+  <Project Path="BookShelf.Model/BookShelf.Model.csproj" />
+  <Project Path="BookShelf.Orchestrator/BookShelf.Orchestrator.csproj" />
+</Solution>
