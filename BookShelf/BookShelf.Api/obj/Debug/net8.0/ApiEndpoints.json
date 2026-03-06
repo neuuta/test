@@ -17,6 +17,16 @@
   },
   {
     "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "GetAllBooksAsync",
+    "RelativePath": "api/v1/books",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
     "Method": "GetBooksAsync",
     "RelativePath": "api/v1/books/{bookId}",
     "HttpMethod": "GET",
@@ -27,6 +37,64 @@
         "Name": "bookId",
         "Type": "System.Int32",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "DeleteBookAsync",
+    "RelativePath": "api/v1/books/{bookId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bookId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "UpdateBookAsync",
+    "RelativePath": "api/v1/books/{bookId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bookId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "BookShelf.Api.Book.Contract.UpdateBook",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BookShelf.Api.Book.BooksController",
+    "Method": "GetBooksPagedAsync",
+    "RelativePath": "api/v1/books/paged",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []

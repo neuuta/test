@@ -28,4 +28,28 @@ public class BookOrchestrator : IBookOrchestrator
 
         return book;
     }
+
+    public async Task<BookDto> DeleteBookByIdAsync(int bookId)
+    {
+        await GetBookByIdAsync(bookId);
+
+        return await _repository.DeleteBookAsync(bookId);
+    }
+
+    public async Task<IEnumerable<BookDto>> GetAllBooksAsync()
+    {
+        return await _repository.GetAllBooksAsync();
+    }
+
+    public async Task<BookDto> UpdateBookAsync(int bookId, BookDto book)
+    {
+        await GetBookByIdAsync(bookId);
+
+        return await _repository.UpdateBookAsync(bookId, book);
+    }
+
+    public async Task<(IEnumerable<BookDto> Items, int TotalCount)> GetBooksPagedAsync(int pageNumber, int pageSize)
+    {
+        return await _repository.GetBooksPagedAsync(pageNumber, pageSize);
+    }
 }

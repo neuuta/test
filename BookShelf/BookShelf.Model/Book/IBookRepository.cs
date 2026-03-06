@@ -11,4 +11,13 @@ public interface IBookRepository
     Task<BookDto> CreateBookAsync(BookDto book);
 
     Task<BookDto> GetBookByIdAsync(int bookId);
+
+    Task<BookDto> DeleteBookAsync(int bookId);
+
+    Task<IEnumerable<BookDto>> GetAllBooksAsync();
+
+    Task<BookDto> UpdateBookAsync(int bookId, BookDto book);
+
+    Task<(IEnumerable<BookDto> Items, int TotalCount)> GetBooksPagedAsync(int pageNumber, int pageSize);
+
 }
